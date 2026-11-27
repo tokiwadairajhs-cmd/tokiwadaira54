@@ -2,3 +2,6 @@
 概要.md
 *_backup.*
 .preview/
+
+# GAS（スプレッドシート側で使うコード）
+gas/
